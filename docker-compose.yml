@@ -1,0 +1,10 @@
+version: '3'
+services: 
+  tmy-app-frontend:
+    build: ./Frontend
+    ports:
+       - "3000:3000"
+  tmy-app-database:
+    build: ./pocketbase_0.30.0_windows_amd64
+    ports: 
+      - "8090:8090"
